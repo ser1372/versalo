@@ -35,10 +35,7 @@ const ogImage = new URL('og.png', pageUrl).href;
 		<header class="top">
 			<div class="wrap top-row">
 				<a class="brand" href={base} aria-label="Versalo home">
-					<svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-						<rect width="32" height="32" rx="8" fill="#f4c95d"></rect>
-						<path d="M8 9h4.2l3.8 10 3.8-10H24l-6.2 15h-3.6z" fill="#0b3d2e"></path>
-					</svg>
+					<img src={`${base}images/logo.svg`} width="28" height="28" alt="" />
 					Versalo
 				</a>
 				<a class="btn btn-small" href="#signup">
@@ -78,9 +75,13 @@ const ogImage = new URL('og.png', pageUrl).href;
 					<div class="grid">
 						{benefits.map((b) => (
 							<article class="benefit">
-								<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
-									<path d={b.icon} fill="currentColor" />
-								</svg>
+								<img
+									src={`${base}images/${b.icon}`}
+									width="40"
+									height="40"
+									alt=""
+									loading="lazy"
+								/>
 								<h3>{b.title}</h3>
 								<p>{b.text}</p>
 							</article>

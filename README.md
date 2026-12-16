@@ -10,6 +10,7 @@ Live: https://ser1372.github.io/versalo/
 - Plain vanilla JavaScript in `src/scripts/signup.js` (form validation and the analytics event)
 - CSS in `public/styles/global.css`, linked with a `<link>` tag, system fonts, no third-party requests
 - Page copy (title, description, benefits) in `src/data/content.js`
+- SVG icons and the logo as files in `public/images/`
 - Astro inlines the script into the HTML at build time
 - Hosted on GitHub Pages, deployed by GitHub Actions on every push to `main`
 
