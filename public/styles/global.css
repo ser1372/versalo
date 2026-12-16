@@ -125,6 +125,26 @@ summary:focus-visible,
 .btn-full {
 	width: 100%;
 }
+.btn:disabled {
+	background: #6d66d8;
+	box-shadow: none;
+	cursor: progress;
+}
+.btn.is-loading::before {
+	content: '';
+	width: 1rem;
+	height: 1rem;
+	margin-right: 0.6rem;
+	border: 2px solid rgb(255 255 255 / 0.45);
+	border-top-color: #fff;
+	border-radius: 50%;
+	animation: spin 0.7s linear infinite;
+}
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
 .code {
 	display: inline-flex;
 	align-items: center;
@@ -1030,5 +1050,8 @@ input[aria-invalid='true'] {
 @media (prefers-reduced-motion: reduce) {
 	html {
 		scroll-behavior: auto;
+	}
+	.btn.is-loading::before {
+		animation: none;
 	}
 }

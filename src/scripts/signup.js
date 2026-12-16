@@ -1,5 +1,10 @@
+// Signup form: validation, success message, the analytics event and a short
+// lock on the button after each signup.
 const form = document.getElementById('signup-form');
 const success = document.getElementById('signup-success');
+const button = form.querySelector('button[type="submit"]');
+// How long the button stays locked after a signup, so a second click cannot repeat it.
+const LOCK_MS = 800;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const fields = [
 	{
@@ -36,6 +41,7 @@ fields.forEach(function (f) {
 
 form.addEventListener('submit', function (e) {
 	e.preventDefault();
+	if (button.disabled) return;
 	const invalid = fields.filter(function (f) {
 		return !validate(f);
 	});
@@ -49,4 +55,11 @@ form.addEventListener('submit', function (e) {
 	success.focus();
 	window.dataLayer = window.dataLayer || [];
 	window.dataLayer.push({ event: 'generate_lead', plan: 'starter' });
+
+	button.disabled = true;
+	button.classList.add('is-loading');
+	setTimeout(function () {
+		button.disabled = false;
+		button.classList.remove('is-loading');
+	}, LOCK_MS);
 });

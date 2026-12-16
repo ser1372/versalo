@@ -92,7 +92,6 @@ export const languages = [
 	['zh-Hant', '繁體中文'],
 ];
 
-// The three benefit blocks. `mock` picks the small illustration in Benefits.astro.
 export const benefits = [
 	{
 		label: 'Translate',

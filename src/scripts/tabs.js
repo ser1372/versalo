@@ -1,4 +1,3 @@
-// Feature tabs: one panel visible at a time, arrow keys move between tabs.
 const tabs = Array.from(document.querySelectorAll('.feature-tab'));
 const panels = document.querySelectorAll('.feature-panel');
 
