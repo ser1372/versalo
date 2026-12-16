@@ -1,4 +1,3 @@
-// Page copy and demo data for every section.
 export const title = 'Versalo: Sell in 30 languages by Friday';
 export const description =
 	'Versalo translates your Shopify store into 30 languages in one click. Products, checkout and SEO tags included. Starter plan $19/month.';
@@ -10,7 +9,6 @@ export const nav = [
 	{ href: '#faq', label: 'FAQ' },
 ];
 
-// The same product page in five languages, switched by the pills in the hero.
 export const demo = [
 	{
 		code: 'EN',
@@ -113,7 +111,6 @@ export const benefits = [
 	},
 ];
 
-// Sample quotes: Versalo is fictional, so these are not real customer reviews.
 export const reviews = [
 	{
 		quote: 'We switched on German and French on a Tuesday. The first order from Lyon came in that weekend.',

@@ -34,6 +34,13 @@ const ogImage = new URL('og.png', pageUrl).href;
 			crossorigin
 		/>
 		<link rel="stylesheet" href={`${base}styles/global.css`} />
+		<noscript>
+			<style>
+				.js-only {
+					display: none;
+				}
+			</style>
+		</noscript>
 		<script is:inline>
 			window.dataLayer = window.dataLayer || [];
 		</script>

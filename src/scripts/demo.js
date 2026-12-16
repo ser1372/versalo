@@ -1,5 +1,3 @@
-// Hero demo: the language pills swap the text of the sample product page
-// and highlight the matching row in the translations panel.
 const tabs = document.querySelectorAll('.demo-tab');
 const page = document.getElementById('demo-page');
 const rows = document.querySelectorAll('.panel-row');

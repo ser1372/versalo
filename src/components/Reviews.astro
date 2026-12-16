@@ -3,7 +3,7 @@ import SectionHead from './SectionHead.astro';
 import { reviews } from '../data/content.js';
 ---
 
-<section class="section" aria-labelledby="reviews-title">
+<section class="section" id="reviews" aria-labelledby="reviews-title">
 	<div class="wrap">
 		<SectionHead eyebrow="Store owners" id="reviews-title">
 			<Fragment slot="title">
@@ -28,7 +28,8 @@ import { reviews } from '../data/content.js';
 			))}
 		</div>
 		<p class="reviews-note">
-			Sample quotes: Versalo is a fictional product, so these are not real customer reviews.
+			Sample quotes and rating: Versalo is a fictional product, so these are not real customer
+			reviews.
 		</p>
 	</div>
 </section>
