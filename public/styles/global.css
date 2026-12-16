@@ -7,15 +7,15 @@
 }
 
 :root {
-	--ink: #0f1222;
-	--muted: #5b6072;
-	--line: #e4e5ef;
-	--soft: #f6f6fc;
-	--brand: #4338e0;
-	--brand-dark: #3429c4;
-	--brand-soft: #ecebfd;
+	--ink: #0d1b21;
+	--muted: #55646b;
+	--line: #dfe6e9;
+	--soft: #f4f8f9;
+	--brand: #0e7490;
+	--brand-dark: #0b5c73;
+	--brand-soft: #e2f3f7;
 	--good: #076a49;
-	--night: #12132b;
+	--night: #0b1f27;
 	--radius: 1.125rem;
 	--shadow: 0 1px 2px rgb(15 18 34 / 0.04), 0 12px 32px -12px rgb(15 18 34 / 0.14);
 	--sans:
@@ -112,7 +112,7 @@ summary:focus-visible,
 	font-weight: 600;
 	text-decoration: none;
 	cursor: pointer;
-	box-shadow: 0 8px 20px -8px rgb(67 56 224 / 0.6);
+	box-shadow: 0 8px 20px -8px rgb(14 116 144 / 0.6);
 }
 .btn:hover {
 	background: var(--brand-dark);
@@ -126,7 +126,7 @@ summary:focus-visible,
 	width: 100%;
 }
 .btn:disabled {
-	background: #6d66d8;
+	background: #5a9fb3;
 	box-shadow: none;
 	cursor: progress;
 }
@@ -320,10 +320,10 @@ h1 {
 	width: 0.5rem;
 	height: 0.5rem;
 	border-radius: 50%;
-	background: #cfd0e0;
+	background: #c9d3d7;
 	box-shadow:
-		0.8rem 0 #cfd0e0,
-		1.6rem 0 #cfd0e0;
+		0.8rem 0 #c9d3d7,
+		1.6rem 0 #c9d3d7;
 	margin-right: 1.6rem;
 }
 .url {
@@ -574,7 +574,7 @@ h3 {
 .engine-link {
 	width: 0;
 	height: 1.75rem;
-	border-left: 2px dashed #b3aef3;
+	border-left: 2px dashed #9fd3e0;
 }
 .engine-hub {
 	display: flex;
@@ -681,12 +681,12 @@ h3 {
 	color: #fff;
 }
 .reach .eyebrow {
-	color: #a9a4ff;
+	color: #7fd4ea;
 }
 .reach-text {
 	max-width: 30rem;
 	margin-top: 1rem;
-	color: #b9bbd0;
+	color: #b4c6cc;
 }
 .stats {
 	display: grid;
@@ -705,7 +705,7 @@ h3 {
 	letter-spacing: -0.03em;
 }
 .stats span {
-	color: #b9bbd0;
+	color: #b4c6cc;
 	font-size: 0.9375rem;
 }
 
@@ -768,7 +768,7 @@ h3 {
 .signup {
 	position: relative;
 	border-color: var(--brand);
-	box-shadow: 0 20px 40px -24px rgb(67 56 224 / 0.45);
+	box-shadow: 0 20px 40px -24px rgb(14 116 144 / 0.45);
 	scroll-margin-top: 5rem;
 }
 .badge {
@@ -806,7 +806,7 @@ input {
 	width: 100%;
 	min-height: 3rem;
 	padding: 0.6rem 0.85rem;
-	border: 1px solid #8f93a8;
+	border: 1px solid #84949b;
 	border-radius: 0.7rem;
 	background: #fff;
 	color: inherit;
@@ -1003,7 +1003,7 @@ input[aria-invalid='true'] {
 		min-width: 1.5rem;
 		height: 0;
 		border-left: 0;
-		border-top: 2px dashed #b3aef3;
+		border-top: 2px dashed #9fd3e0;
 	}
 	.engine-hub {
 		flex: none;
