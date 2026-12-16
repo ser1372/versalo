@@ -1,23 +1,25 @@
+---
+import Demo from './Demo.astro';
+---
+
 <section class="hero">
-	<div class="wrap">
-		<p class="eyebrow">Translation app for Shopify stores</p>
-		<h1>Sell in 30 languages by Friday</h1>
-		<p class="lead">
-			Versalo translates your whole Shopify store in one click, so shoppers abroad can read,
-			trust and buy in their own language.
-		</p>
-		<a class="btn" href="#signup">
-			Start with Starter
-		</a>
-		<ul class="langs" aria-label="Some of the 30 languages">
-			<li>Deutsch</li>
-			<li>Français</li>
-			<li>Español</li>
-			<li>Italiano</li>
-			<li>日本語</li>
-			<li>Português</li>
-			<li>Nederlands</li>
-			<li>+23 more</li>
-		</ul>
+	<div class="wrap hero-grid">
+		<div>
+			<p class="label">Translation app for Shopify stores</p>
+			<h1>Sell in 30 languages by Friday</h1>
+			<p class="lead">
+				Versalo translates your whole Shopify store in one click, so shoppers abroad can
+				read, trust and buy in their own language.
+			</p>
+			<div class="cta-row">
+				<a class="btn" href="#signup">
+					Start with Starter
+				</a>
+				<a class="cta-note" href="#pricing">
+					$19 a month, cancel any time
+				</a>
+			</div>
+		</div>
+		<Demo />
 	</div>
 </section>

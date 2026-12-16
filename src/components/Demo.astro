@@ -1,0 +1,46 @@
+---
+import { demo } from '../data/content.js';
+
+const first = demo[0];
+---
+
+<figure class="demo">
+	<figcaption class="label">One product, five of your thirty languages</figcaption>
+	<div class="demo-tabs" role="group" aria-label="Preview language">
+		{demo.map((d, i) => (
+			<button
+				class="demo-tab"
+				type="button"
+				aria-pressed={i === 0 ? 'true' : 'false'}
+				aria-label={`${d.code} ${d.name}`}
+				data-lang={d.lang}
+				data-title={d.title}
+				data-text={d.text}
+				data-cta={d.cta}
+			>
+				{d.code}
+			</button>
+		))}
+	</div>
+	<div class="demo-card" id="demo-card" lang={first.lang} aria-live="polite">
+		<img src={`${import.meta.env.BASE_URL}images/mug.svg`} width="96" height="96" alt="" />
+		<div class="demo-body">
+			<p class="demo-title" id="demo-title">
+				{first.title}
+			</p>
+			<p class="demo-text" id="demo-text">
+				{first.text}
+			</p>
+			<p class="demo-buy">
+				<span class="demo-price">$24.00</span>
+				<span class="demo-cta" id="demo-cta">
+					{first.cta}
+				</span>
+			</p>
+		</div>
+	</div>
+</figure>
+
+<script>
+	import '../scripts/demo.js';
+</script>

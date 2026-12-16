@@ -8,9 +8,9 @@ Live: https://ser1372.github.io/versalo/
 
 - [Astro](https://astro.build) 7, static output, no UI framework
 - Plain vanilla JavaScript in `src/scripts/signup.js` (form validation and the analytics event)
-- CSS in `public/styles/global.css`, linked with a `<link>` tag, system fonts, no third-party requests
+- CSS in `public/styles/global.css`, linked with a `<link>` tag; no third-party requests
+- One self-hosted headline font, Fraunces (SIL Open Font License, see `public/fonts/OFL.txt`); body text uses system fonts
 - Page copy (title, description, benefits) in `src/data/content.js`
-- SVG icons and the logo as files in `public/images/`
 - Astro inlines the script into the HTML at build time
 - Hosted on GitHub Pages, deployed by GitHub Actions on every push to `main`
 
@@ -18,10 +18,10 @@ Live: https://ser1372.github.io/versalo/
 
 - `src/pages/index.astro` puts the page together from components
 - `src/layouts/Base.astro` holds the `<head>`: title, meta description, Open Graph tags, canonical link
-- `src/components/` has one file per section: `Header`, `Hero`, `Benefits`, `Pricing`, `SignupForm`, `Footer`
+- `src/components/` has one file per section: `Header`, `Hero` (with `Demo`), `Languages`, `Benefits`, `Pricing`, `SignupForm`, `Footer`
 - `src/data/content.js` holds the page copy
-- `src/scripts/signup.js` holds the form logic
-- `public/` holds the stylesheet, images and the Open Graph image
+- `src/scripts/signup.js` holds the form logic, `src/scripts/demo.js` the language tabs in the hero
+- `public/` holds the stylesheet, font, images and the Open Graph image
 
 ## What the page does
 

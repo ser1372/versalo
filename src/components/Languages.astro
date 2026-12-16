@@ -1,0 +1,18 @@
+---
+import { languages } from '../data/content.js';
+---
+
+<section class="langs" aria-labelledby="langs-title">
+	<div class="wrap">
+		<h2 class="label" id="langs-title">
+			All thirty
+		</h2>
+		<ul>
+			{languages.map(([code, name]) => (
+				<li>
+					<bdi lang={code}>{name}</bdi>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>
