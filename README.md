@@ -22,7 +22,6 @@ Live: https://ser1372.github.io/versalo/
 - `src/data/content.js` holds the page copy
 - `src/scripts/signup.js` holds the form logic
 - `public/` holds the stylesheet, images and the Open Graph image
-- `scripts/make-og.mjs` is a one-off build helper that renders `scripts/og.svg` to `public/og.png`; it is not part of the page
 
 ## What the page does
 
@@ -40,7 +39,6 @@ npm install
 npm run dev      # local dev server
 npm run build    # static site in dist/
 npm run preview  # serve the build
-npm run og       # re-render public/og.png from scripts/og.svg
 ```
 
 The site URL and base path are set in `astro.config.mjs`; the canonical link and Open Graph URLs are built from them.
