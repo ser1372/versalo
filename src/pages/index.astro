@@ -4,8 +4,14 @@ import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
 import Languages from '../components/Languages.astro';
 import Benefits from '../components/Benefits.astro';
+import Engine from '../components/Engine.astro';
+import Features from '../components/Features.astro';
+import Reach from '../components/Reach.astro';
+import Steps from '../components/Steps.astro';
 import Pricing from '../components/Pricing.astro';
 import SignupForm from '../components/SignupForm.astro';
+import Faq from '../components/Faq.astro';
+import FinalCta from '../components/FinalCta.astro';
 import Footer from '../components/Footer.astro';
 ---
 
@@ -15,12 +21,23 @@ import Footer from '../components/Footer.astro';
 		<Hero />
 		<Languages />
 		<Benefits />
-		<section class="offer" id="pricing" aria-labelledby="pricing-title">
-			<div class="wrap offer-grid">
-				<Pricing />
-				<SignupForm />
+		<Engine />
+		<Features />
+		<Reach />
+		<Steps />
+		<section class="section" id="pricing" aria-labelledby="pricing-title">
+			<div class="wrap">
+				<p class="eyebrow">Pricing</p>
+				<h2 id="pricing-title">One plan. Everything included.</h2>
+				<p class="section-lead">No word counts and no metering.</p>
+				<div class="offer-grid">
+					<Pricing />
+					<SignupForm />
+				</div>
 			</div>
 		</section>
+		<Faq />
+		<FinalCta />
 	</main>
 	<Footer />
 </Base>

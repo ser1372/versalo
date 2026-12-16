@@ -1,9 +1,19 @@
+---
+import { nav } from '../data/content.js';
+---
+
 <header class="top">
 	<div class="wrap top-row">
 		<a class="brand" href={import.meta.env.BASE_URL}>
+			<img src={`${import.meta.env.BASE_URL}images/logo.svg`} width="28" height="28" alt="" />
 			Versalo
 		</a>
-		<a class="top-link" href="#signup">
+		<nav class="nav" aria-label="Main">
+			{nav.map((n) => (
+				<a href={n.href}>{n.label}</a>
+			))}
+		</nav>
+		<a class="btn btn-small" href="#signup">
 			Get started
 		</a>
 	</div>

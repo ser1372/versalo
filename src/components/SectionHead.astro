@@ -1,0 +1,15 @@
+---
+const { eyebrow, id } = Astro.props;
+---
+
+<div class="head">
+	<div>
+		<p class="eyebrow">{eyebrow}</p>
+		<h2 id={id}>
+			<slot name="title" />
+		</h2>
+	</div>
+	<p class="head-text">
+		<slot />
+	</p>
+</div>

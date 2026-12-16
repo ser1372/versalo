@@ -1,0 +1,25 @@
+---
+import SectionHead from './SectionHead.astro';
+import { steps } from '../data/content.js';
+---
+
+<section class="section" id="how-it-works" aria-labelledby="steps-title">
+	<div class="wrap">
+		<SectionHead eyebrow="How it works" id="steps-title">
+			<Fragment slot="title">
+				Install Monday. <span class="hl">Launch</span> Friday.
+			</Fragment>
+			Three steps, and most of the week is yours to read through the result.
+		</SectionHead>
+
+		<ol class="steps">
+			{steps.map((s, i) => (
+				<li>
+					<span class="step-num">{i + 1}</span>
+					<h3>{s.title}</h3>
+					<p>{s.text}</p>
+				</li>
+			))}
+		</ol>
+	</div>
+</section>

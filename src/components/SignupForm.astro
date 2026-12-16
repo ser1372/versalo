@@ -1,9 +1,10 @@
-<div class="signup" id="signup">
-	<h2>Start your Starter plan</h2>
+<div class="card signup" id="signup">
+	<p class="badge">Start here</p>
+	<h3>Start your Starter plan</h3>
 	<p class="muted" id="signup-intro">
 		Leave your details and we will get your store ready.
 	</p>
-	<form id="signup-form" novalidate>
+	<form id="signup-form" method="post" novalidate>
 		<div class="field">
 			<label for="name">Name</label>
 			<input
@@ -11,6 +12,7 @@
 				name="name"
 				type="text"
 				autocomplete="name"
+				maxlength="100"
 				aria-describedby="name-error"
 				required
 			/>
@@ -24,6 +26,7 @@
 				type="email"
 				autocomplete="email"
 				inputmode="email"
+				maxlength="254"
 				aria-describedby="email-error"
 				required
 			/>
@@ -33,6 +36,9 @@
 			Sign up
 		</button>
 	</form>
+	<noscript>
+		<p class="error">This form needs JavaScript to work.</p>
+	</noscript>
 	<p class="success" id="signup-success" role="status" tabindex="-1" hidden>
 		Thanks! You are signed up for the Starter plan. We will be in touch shortly.
 	</p>

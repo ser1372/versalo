@@ -1,17 +1,60 @@
 ---
+import SectionHead from './SectionHead.astro';
 import { benefits } from '../data/content.js';
 ---
 
-<section class="benefits" aria-labelledby="benefits-title">
+<section class="section" id="features" aria-labelledby="benefits-title">
 	<div class="wrap">
-		<h2 id="benefits-title">Why store owners pick Versalo</h2>
-		<ol class="benefit-list">
-			{benefits.map((b) => (
-				<li class="benefit">
+		<SectionHead eyebrow="What you get" id="benefits-title">
+			<Fragment slot="title">
+				Everything to sell abroad, in <span class="hl">one</span> app
+			</Fragment>
+			What you would otherwise piece together from a translator, an SEO plugin and a
+			proofreader, done in one place.
+		</SectionHead>
+
+		<div class="cards">
+			{benefits.map((b, i) => (
+				<article class="card benefit">
+					<p class="eyebrow">
+						0{i + 1} / {b.label}
+					</p>
 					<h3>{b.title}</h3>
 					<p>{b.text}</p>
-				</li>
+
+					{b.mock === 'translate' && (
+						<div class="mock" aria-hidden="true">
+							<p class="mock-strong">Stoneware mug</p>
+							<p class="mock-muted">translated into 30 languages</p>
+							<p class="chips">
+								<span>DE done</span>
+								<span>FR done</span>
+								<span>JA done</span>
+							</p>
+						</div>
+					)}
+					{b.mock === 'rank' && (
+						<div class="mock" aria-hidden="true">
+							<p class="mock-url">yourstore.com/de/</p>
+							<p class="mock-link">Becher aus Steinzeug</p>
+							<p class="mock-muted">Von Hand glasiert. Fasst 350 ml…</p>
+							<p class="chips">
+								<span>hreflang set</span>
+							</p>
+						</div>
+					)}
+					{b.mock === 'refine' && (
+						<div class="mock" aria-hidden="true">
+							<p class="mock-label">German</p>
+							<p class="mock-muted">Add to cart</p>
+							<p class="mock-field">In den Warenkorb</p>
+							<p class="chips">
+								<span>locked</span>
+							</p>
+						</div>
+					)}
+				</article>
 			))}
-		</ol>
+		</div>
 	</div>
 </section>

@@ -1,0 +1,64 @@
+---
+import SectionHead from './SectionHead.astro';
+import { features } from '../data/content.js';
+---
+
+<section class="section" aria-labelledby="features-title">
+	<div class="wrap">
+		<SectionHead eyebrow="Product tour" id="features-title">
+			<Fragment slot="title">
+				A look <span class="hl">inside</span> Versalo
+			</Fragment>
+			Click through the three screens you will use most after the first translation.
+		</SectionHead>
+
+		<div class="card features">
+			<div class="feature-tabs" role="tablist" aria-label="Features">
+				{features.map((f, i) => (
+					<button
+						class="feature-tab"
+						type="button"
+						role="tab"
+						id={`tab-${f.id}`}
+						aria-controls={`panel-${f.id}`}
+						aria-selected={i === 0 ? 'true' : 'false'}
+						tabindex={i === 0 ? 0 : -1}
+					>
+						{f.tab}
+					</button>
+				))}
+			</div>
+			{features.map((f, i) => (
+				<div
+					class="feature-panel"
+					role="tabpanel"
+					id={`panel-${f.id}`}
+					aria-labelledby={`tab-${f.id}`}
+					hidden={i !== 0}
+				>
+					<div class="feature-copy">
+						<h3>{f.title}</h3>
+						<p>{f.text}</p>
+						<ul class="ticks">
+							{f.points.map((p) => (
+								<li>{p}</li>
+							))}
+						</ul>
+					</div>
+					<div class="feature-mock">
+						{f.rows.map(([label, value]) => (
+							<div class="mock-row">
+								<p class="mock-label">{label}</p>
+								<p class="mock-field">{value}</p>
+							</div>
+						))}
+					</div>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<script>
+	import '../scripts/tabs.js';
+</script>

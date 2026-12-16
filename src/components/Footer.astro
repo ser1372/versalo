@@ -1,6 +1,31 @@
+---
+import { nav } from '../data/content.js';
+---
+
 <footer class="foot">
+	<div class="wrap foot-grid">
+		<div>
+			<p class="brand">
+				<img
+					src={`${import.meta.env.BASE_URL}images/logo.svg`}
+					width="24"
+					height="24"
+					alt=""
+					loading="lazy"
+				/>
+				Versalo
+			</p>
+			<p class="foot-text">One-click translation for Shopify stores, in 30 languages.</p>
+		</div>
+		<nav aria-label="Footer">
+			<p class="eyebrow">Product</p>
+			{nav.map((n) => (
+				<a href={n.href}>{n.label}</a>
+			))}
+		</nav>
+	</div>
 	<div class="wrap">
-		<p>
+		<p class="foot-note">
 			Versalo is a fictional product. This page is a demo and is not affiliated with Shopify.
 		</p>
 	</div>

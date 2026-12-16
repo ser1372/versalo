@@ -1,0 +1,18 @@
+---
+import { faq } from '../data/content.js';
+---
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+	<div class="wrap">
+		<p class="eyebrow">FAQ</p>
+		<h2 id="faq-title">Questions, answered</h2>
+		<div class="faq">
+			{faq.map((f) => (
+				<details>
+					<summary>{f.q}</summary>
+					<p>{f.a}</p>
+				</details>
+			))}
+		</div>
+	</div>
+</section>

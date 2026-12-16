@@ -4,8 +4,7 @@ import { demo } from '../data/content.js';
 const first = demo[0];
 ---
 
-<figure class="demo">
-	<figcaption class="label">One product, five of your thirty languages</figcaption>
+<div class="demo">
 	<div class="demo-tabs" role="group" aria-label="Preview language">
 		{demo.map((d, i) => (
 			<button
@@ -14,6 +13,7 @@ const first = demo[0];
 				aria-pressed={i === 0 ? 'true' : 'false'}
 				aria-label={`${d.code} ${d.name}`}
 				data-lang={d.lang}
+				data-path={d.path}
 				data-title={d.title}
 				data-text={d.text}
 				data-cta={d.cta}
@@ -22,24 +22,53 @@ const first = demo[0];
 			</button>
 		))}
 	</div>
-	<div class="demo-card" id="demo-card" lang={first.lang} aria-live="polite">
-		<img src={`${import.meta.env.BASE_URL}images/mug.svg`} width="96" height="96" alt="" />
-		<div class="demo-body">
-			<p class="demo-title" id="demo-title">
-				{first.title}
-			</p>
-			<p class="demo-text" id="demo-text">
-				{first.text}
-			</p>
-			<p class="demo-buy">
-				<span class="demo-price">$24.00</span>
-				<span class="demo-cta" id="demo-cta">
-					{first.cta}
-				</span>
+
+	<div class="browser">
+		<div class="browser-bar">
+			<span class="dots" aria-hidden="true"></span>
+			<p class="url">
+				yourstore.com/<span id="demo-path">{first.path}</span>
 			</p>
 		</div>
+		<div class="product" id="demo-page" lang={first.lang} aria-live="polite">
+			<img
+				src={`${import.meta.env.BASE_URL}images/mug.svg`}
+				width="120"
+				height="120"
+				alt=""
+			/>
+			<div class="product-body">
+				<p class="product-title" id="demo-title">
+					{first.title}
+				</p>
+				<p class="product-price">$24.00</p>
+				<p class="product-text" id="demo-text">
+					{first.text}
+				</p>
+				<p class="product-cta" id="demo-cta">
+					{first.cta}
+				</p>
+			</div>
+		</div>
 	</div>
-</figure>
+
+	<div class="panel">
+		<p class="panel-head">
+			<span>Storefront translations</span>
+			<span class="status">All live</span>
+		</p>
+		<ul>
+			{demo.map((d, i) => (
+				<li class:list={['panel-row', { 'is-active': i === 0 }]} data-lang={d.lang}>
+					<span class="code">{d.code}</span>
+					<span class="panel-name">{d.name}</span>
+					<span class="panel-count">214 items</span>
+					<span class="status">Live</span>
+				</li>
+			))}
+		</ul>
+	</div>
+</div>
 
 <script>
 	import '../scripts/demo.js';
