@@ -8,8 +8,9 @@ Live: https://ser1372.github.io/versalo/
 
 - [Astro](https://astro.build) 7, static output, no UI framework
 - Plain vanilla JavaScript in `src/scripts/signup.js` (form validation and the analytics event)
-- CSS in `src/styles/global.css`, system fonts, no third-party requests
-- Astro inlines both into the HTML at build time, so the page loads in a single request
+- CSS in `public/styles/global.css`, linked with a `<link>` tag, system fonts, no third-party requests
+- Page copy (title, description, benefits) in `src/data/content.js`
+- Astro inlines the script into the HTML at build time
 - Hosted on GitHub Pages, deployed by GitHub Actions on every push to `main`
 
 ## What the page does
