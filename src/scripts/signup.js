@@ -4,6 +4,9 @@ const form = document.getElementById('signup-form');
 const success = document.getElementById('signup-success');
 const button = form.querySelector('button[type="submit"]');
 const LOCK_MS = 800;
+const DONE = 'Thanks! You are signed up for the Starter plan. We will be in touch shortly.';
+const REPEAT = 'You are already signed up with this email.';
+const signedUp = new Set();
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const fields = [
 	{
@@ -51,9 +54,16 @@ form.addEventListener('submit', function (e) {
 		invalid[0].input.focus();
 		return;
 	}
+	const email = fields[1].input.value.trim().toLowerCase();
+	const repeat = signedUp.has(email);
+	signedUp.add(email);
+
 	form.reset();
+	success.textContent = repeat ? REPEAT : DONE;
 	success.hidden = false;
 	success.focus();
+	if (repeat) return;
+
 	window.dataLayer.push({ event: 'generate_lead', plan: 'starter' });
 
 	button.disabled = true;

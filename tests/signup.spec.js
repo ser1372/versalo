@@ -136,4 +136,30 @@ test.describe('valid form', () => {
 		expect(await dataLayer(page)).toEqual([LEAD]);
 		await expect(page.locator(submit)).toBeEnabled();
 	});
+
+	test('the same email again does not count a second time', async ({ page }) => {
+		const f = await fill(page, 'Ada Lovelace', 'ada@store.com');
+		await f.submit.click();
+		await expect(f.success).toContainText('signed up for the Starter plan');
+		await expect(f.submit).toBeEnabled();
+
+		await fill(page, 'Ada', ' ADA@store.com ');
+		await f.submit.click();
+
+		await expect(f.success).toHaveText('You are already signed up with this email.');
+		expect(await dataLayer(page)).toEqual([LEAD]);
+	});
+
+	test('a different email counts as a new signup', async ({ page }) => {
+		const f = await fill(page, 'Ada Lovelace', 'ada@store.com');
+		await f.submit.click();
+		await expect(f.success).toBeVisible();
+		await expect(f.submit).toBeEnabled();
+
+		await fill(page, 'Bob', 'bob@store.com');
+		await f.submit.click();
+
+		await expect(f.success).toContainText('signed up for the Starter plan');
+		expect(await dataLayer(page)).toEqual([LEAD, LEAD]);
+	});
 });
