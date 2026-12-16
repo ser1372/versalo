@@ -1,0 +1,33 @@
+# Versalo landing page
+
+One-page landing page for Versalo, a fictional app that translates Shopify stores into 30 languages in one click.
+
+Live: https://ser1372.github.io/versalo/
+
+## Stack
+
+- [Astro](https://astro.build) 7, static output, no UI framework
+- Plain vanilla JavaScript, inlined (form validation and the analytics event)
+- CSS inlined into the HTML, system fonts, no third-party requests
+- Hosted on GitHub Pages, deployed by GitHub Actions on every push to `main`
+
+## What the page does
+
+- Signup form with name and email. An empty name or an invalid email shows an error next to the field.
+- A valid form shows a success message without reloading the page and runs
+  `window.dataLayer.push({event: "generate_lead", plan: "starter"})`.
+- The form has no backend: nothing is sent or stored. Versalo is fictional.
+
+## Run it
+
+Needs Node 22.23.4 or later (`nvm use`).
+
+```sh
+npm install
+npm run dev      # local dev server
+npm run build    # static site in dist/
+npm run preview  # serve the build
+npm run og       # re-render public/og.png from scripts/og.svg
+```
+
+The site URL and base path are set in `astro.config.mjs`; the canonical link and Open Graph URLs are built from them.
