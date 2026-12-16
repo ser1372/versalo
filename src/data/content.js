@@ -113,54 +113,22 @@ export const benefits = [
 	},
 ];
 
-export const features = [
+// Sample quotes: Versalo is fictional, so these are not real customer reviews.
+export const reviews = [
 	{
-		id: 'edit',
-		tab: 'Edit translations',
-		title: 'Fix any line without leaving the page',
-		text: 'Every translated string sits next to its source. Change it, save it, and it is live.',
-		points: [
-			'Source and translation side by side',
-			'Edit one string or a whole collection',
-			'Lock a phrase so it never changes',
-		],
-		rows: [
-			['Source', 'Stoneware mug'],
-			['German', 'Becher aus Steinzeug'],
-			['French', 'Tasse en grès'],
-		],
+		quote: 'We switched on German and French on a Tuesday. The first order from Lyon came in that weekend.',
+		name: 'Marta',
+		store: 'Ceramics store, Lisbon',
 	},
 	{
-		id: 'glossary',
-		tab: 'Glossary',
-		title: 'Your brand terms stay your brand terms',
-		text: 'Tell Versalo which words to keep as they are and which to translate the same way every time.',
-		points: [
-			'Product and brand names left untouched',
-			'One fixed translation per term, per language',
-			'Applied to every page automatically',
-		],
-		rows: [
-			['Never translate', 'Northwind Ceramics'],
-			['Always, in German', 'stoneware → Steinzeug'],
-			['Always, in French', 'stoneware → grès'],
-		],
+		quote: 'I expected a month of spreadsheets. It took one afternoon, and most of that was reading the result.',
+		name: 'Jonas',
+		store: 'Furniture store, Aarhus',
 	},
 	{
-		id: 'seo',
-		tab: 'Multilingual SEO',
-		title: 'A real page for every language',
-		text: 'Each language lives at its own address, so search engines can index it and shoppers can share it.',
-		points: [
-			'Clean subfolder URLs such as /de/ and /fr/',
-			'Translated titles, descriptions and image alt text',
-			'hreflang links added for you',
-		],
-		rows: [
-			['English', 'yourstore.com/products/stoneware-mug'],
-			['German', 'yourstore.com/de/products/becher-aus-steinzeug'],
-			['French', 'yourstore.com/fr/products/tasse-en-gres'],
-		],
+		quote: 'Being able to edit a line and lock it is why we stayed. Our product names stay ours in every language.',
+		name: 'Kenji',
+		store: 'Outdoor gear store, Osaka',
 	},
 ];
 

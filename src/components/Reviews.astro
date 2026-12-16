@@ -1,0 +1,34 @@
+---
+import SectionHead from './SectionHead.astro';
+import { reviews } from '../data/content.js';
+---
+
+<section class="section" aria-labelledby="reviews-title">
+	<div class="wrap">
+		<SectionHead eyebrow="Store owners" id="reviews-title">
+			<Fragment slot="title">
+				One week, <span class="hl">new</span> markets
+			</Fragment>
+			What the first week with Versalo looks like, in the words of the people running the
+			store.
+		</SectionHead>
+
+		<div class="reviews">
+			{reviews.map((r) => (
+				<figure class="card review">
+					<p class="stars" aria-hidden="true">
+						★★★★★
+					</p>
+					<blockquote>{r.quote}</blockquote>
+					<figcaption>
+						<strong>{r.name}</strong>
+						{r.store}
+					</figcaption>
+				</figure>
+			))}
+		</div>
+		<p class="reviews-note">
+			Sample quotes: Versalo is a fictional product, so these are not real customer reviews.
+		</p>
+	</div>
+</section>
