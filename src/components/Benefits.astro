@@ -1,0 +1,24 @@
+---
+import { benefits } from '../data/content.js';
+---
+
+<section class="benefits" aria-labelledby="benefits-title">
+	<div class="wrap">
+		<h2 id="benefits-title">Why store owners pick Versalo</h2>
+		<div class="grid">
+			{benefits.map((b) => (
+				<article class="benefit">
+					<img
+						src={`${import.meta.env.BASE_URL}images/${b.icon}`}
+						width="40"
+						height="40"
+						alt=""
+						loading="lazy"
+					/>
+					<h3>{b.title}</h3>
+					<p>{b.text}</p>
+				</article>
+			))}
+		</div>
+	</div>
+</section>

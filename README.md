@@ -14,6 +14,16 @@ Live: https://ser1372.github.io/versalo/
 - Astro inlines the script into the HTML at build time
 - Hosted on GitHub Pages, deployed by GitHub Actions on every push to `main`
 
+## Structure
+
+- `src/pages/index.astro` puts the page together from components
+- `src/layouts/Base.astro` holds the `<head>`: title, meta description, Open Graph tags, canonical link
+- `src/components/` has one file per section: `Header`, `Hero`, `Benefits`, `Pricing`, `SignupForm`, `Footer`
+- `src/data/content.js` holds the page copy
+- `src/scripts/signup.js` holds the form logic
+- `public/` holds the stylesheet, images and the Open Graph image
+- `scripts/make-og.mjs` is a one-off build helper that renders `scripts/og.svg` to `public/og.png`; it is not part of the page
+
 ## What the page does
 
 - Signup form with name and email. An empty name or an invalid email shows an error next to the field.
