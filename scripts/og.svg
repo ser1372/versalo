@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#0b3d2e"/>
-  <circle cx="1040" cy="120" r="260" fill="#0b6b4f"/>
-  <circle cx="1120" cy="560" r="160" fill="#f4c95d"/>
-  <rect x="80" y="80" width="64" height="64" rx="16" fill="#f4c95d"/>
-  <path d="M96 98h8.4l7.6 20 7.6-20H128l-12.4 30h-7.2z" fill="#0b3d2e"/>
-  <text x="164" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">Versalo</text>
-  <text font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" fill="#fff">
-    <tspan x="80" y="320">Sell in 30 languages</tspan>
-    <tspan x="80" y="420">by Friday</tspan>
-  </text>
-  <text x="80" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#cfe6dc">One-click translation for Shopify stores</text>
+	<rect width="1200" height="630" fill="#0b3d2e"/>
+	<circle cx="1040" cy="120" r="260" fill="#0b6b4f"/>
+	<circle cx="1120" cy="560" r="160" fill="#f4c95d"/>
+	<rect x="80" y="80" width="64" height="64" rx="16" fill="#f4c95d"/>
+	<path d="M96 98h8.4l7.6 20 7.6-20H128l-12.4 30h-7.2z" fill="#0b3d2e"/>
+	<text x="164" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">Versalo</text>
+	<text font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" fill="#fff">
+		<tspan x="80" y="320">Sell in 30 languages</tspan>
+		<tspan x="80" y="420">by Friday</tspan>
+	</text>
+	<text x="80" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#cfe6dc">One-click translation for Shopify stores</text>
 </svg>

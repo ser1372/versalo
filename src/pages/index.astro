@@ -7,161 +7,178 @@ const ogImage = new URL('og.png', pageUrl).href;
 
 const title = 'Versalo: Sell in 30 languages by Friday';
 const description =
-  'Versalo translates your Shopify store into 30 languages in one click. Products, checkout and SEO tags included. Starter plan $19/month.';
+	'Versalo translates your Shopify store into 30 languages in one click. Products, checkout and SEO tags included. Starter plan $19/month.';
 
 const benefits = [
-  {
-    title: 'One click, whole store',
-    text: 'Install Versalo, pick your languages and press Translate. Products, collections, menus, checkout and emails are done in minutes, with no files to export.',
-    icon: 'M13 2 4 14h7l-1 8 9-12h-7z',
-  },
-  {
-    title: 'Found on Google abroad',
-    text: 'Every language gets its own URLs, translated meta tags and hreflang links, so shoppers in Berlin or Tokyo find you in their own search results.',
-    icon: 'M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25 1.42-1.42-4.25-4.24A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z',
-  },
-  {
-    title: 'Your wording, always',
-    text: 'Change any translation right on the page and lock it. New products are translated as you add them, and your edits are never overwritten.',
-    icon: 'm3 17.25V21h3.75L17.8 9.94l-3.75-3.75zM20.7 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z',
-  },
+	{
+		title: 'One click, whole store',
+		text: 'Install Versalo, pick your languages and press Translate. Products, collections, menus, checkout and emails are done in minutes, with no files to export.',
+		icon: 'M13 2 4 14h7l-1 8 9-12h-7z',
+	},
+	{
+		title: 'Found on Google abroad',
+		text: 'Every language gets its own URLs, translated meta tags and hreflang links, so shoppers in Berlin or Tokyo find you in their own search results.',
+		icon: 'M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25 1.42-1.42-4.25-4.24A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z',
+	},
+	{
+		title: 'Your wording, always',
+		text: 'Change any translation right on the page and lock it. New products are translated as you add them, and your edits are never overwritten.',
+		icon: 'm3 17.25V21h3.75L17.8 9.94l-3.75-3.75zM20.7 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z',
+	},
 ];
 ---
 
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={pageUrl} />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Versalo" />
-    <meta property="og:url" content={pageUrl} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Versalo: Sell in 30 languages by Friday" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0b3d2e" />
-    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-    </script>
-  </head>
-  <body>
-    <header class="top">
-      <div class="wrap top-row">
-        <a class="brand" href={base} aria-label="Versalo home">
-          <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-            <rect width="32" height="32" rx="8" fill="#f4c95d"></rect>
-            <path d="M8 9h4.2l3.8 10 3.8-10H24l-6.2 15h-3.6z" fill="#0b3d2e"></path>
-          </svg>
-          Versalo
-        </a>
-        <a class="btn btn-small" href="#signup">Get started</a>
-      </div>
-    </header>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={pageUrl} />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Versalo" />
+		<meta property="og:url" content={pageUrl} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={ogImage} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Versalo: Sell in 30 languages by Friday" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="theme-color" content="#0b3d2e" />
+		<link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+		<script is:inline>
+			window.dataLayer = window.dataLayer || [];
+		</script>
+	</head>
+	<body>
+		<header class="top">
+			<div class="wrap top-row">
+				<a class="brand" href={base} aria-label="Versalo home">
+					<svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+						<rect width="32" height="32" rx="8" fill="#f4c95d"></rect>
+						<path d="M8 9h4.2l3.8 10 3.8-10H24l-6.2 15h-3.6z" fill="#0b3d2e"></path>
+					</svg>
+					Versalo
+				</a>
+				<a class="btn btn-small" href="#signup">
+					Get started
+				</a>
+			</div>
+		</header>
 
-    <main>
-      <section class="hero">
-        <div class="wrap">
-          <p class="eyebrow">Translation app for Shopify stores</p>
-          <h1>Sell in 30 languages by Friday</h1>
-          <p class="lead">
-            Versalo translates your whole Shopify store in one click, so shoppers abroad can read,
-            trust and buy in their own language.
-          </p>
-          <a class="btn" href="#signup">Start with Starter</a>
-          <ul class="langs" aria-label="Some of the 30 languages">
-            <li>Deutsch</li>
-            <li>Français</li>
-            <li>Español</li>
-            <li>Italiano</li>
-            <li>日本語</li>
-            <li>Português</li>
-            <li>Nederlands</li>
-            <li>+23 more</li>
-          </ul>
-        </div>
-      </section>
+		<main>
+			<section class="hero">
+				<div class="wrap">
+					<p class="eyebrow">Translation app for Shopify stores</p>
+					<h1>Sell in 30 languages by Friday</h1>
+					<p class="lead">
+						Versalo translates your whole Shopify store in one click, so shoppers abroad
+						can read, trust and buy in their own language.
+					</p>
+					<a class="btn" href="#signup">
+						Start with Starter
+					</a>
+					<ul class="langs" aria-label="Some of the 30 languages">
+						<li>Deutsch</li>
+						<li>Français</li>
+						<li>Español</li>
+						<li>Italiano</li>
+						<li>日本語</li>
+						<li>Português</li>
+						<li>Nederlands</li>
+						<li>+23 more</li>
+					</ul>
+				</div>
+			</section>
 
-      <section class="benefits" aria-labelledby="benefits-title">
-        <div class="wrap">
-          <h2 id="benefits-title">Why store owners pick Versalo</h2>
-          <div class="grid">
-            {
-              benefits.map((b) => (
-                <article class="benefit">
-                  <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d={b.icon} fill="currentColor" />
-                  </svg>
-                  <h3>{b.title}</h3>
-                  <p>{b.text}</p>
-                </article>
-              ))
-            }
-          </div>
-        </div>
-      </section>
+			<section class="benefits" aria-labelledby="benefits-title">
+				<div class="wrap">
+					<h2 id="benefits-title">Why store owners pick Versalo</h2>
+					<div class="grid">
+						{benefits.map((b) => (
+							<article class="benefit">
+								<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+									<path d={b.icon} fill="currentColor" />
+								</svg>
+								<h3>{b.title}</h3>
+								<p>{b.text}</p>
+							</article>
+						))}
+					</div>
+				</div>
+			</section>
 
-      <section class="offer" id="pricing" aria-labelledby="pricing-title">
-        <div class="wrap offer-grid">
-          <div class="card price-card">
-            <h2 id="pricing-title">Pricing</h2>
-            <h3 class="plan">Starter</h3>
-            <p class="price">$19/month</p>
-            <ul class="ticks">
-              <li>All 30 languages</li>
-              <li>One Shopify store</li>
-              <li>Translated SEO tags and URLs</li>
-              <li>Cancel any time</li>
-            </ul>
-          </div>
+			<section class="offer" id="pricing" aria-labelledby="pricing-title">
+				<div class="wrap offer-grid">
+					<div class="card price-card">
+						<h2 id="pricing-title">Pricing</h2>
+						<h3 class="plan">Starter</h3>
+						<p class="price">$19/month</p>
+						<ul class="ticks">
+							<li>All 30 languages</li>
+							<li>One Shopify store</li>
+							<li>Translated SEO tags and URLs</li>
+							<li>Cancel any time</li>
+						</ul>
+					</div>
 
-          <div class="card" id="signup">
-            <h2>Start your Starter plan</h2>
-            <p class="muted" id="signup-intro">Leave your details and we will get your store ready.</p>
-            <form id="signup-form" novalidate>
-              <div class="field">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required />
-                <p class="error" id="name-error" role="alert" hidden></p>
-              </div>
-              <div class="field">
-                <label for="email">Email</label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  autocomplete="email"
-                  inputmode="email"
-                  aria-describedby="email-error"
-                  required
-                />
-                <p class="error" id="email-error" role="alert" hidden></p>
-              </div>
-              <button class="btn btn-full" type="submit">Sign up</button>
-            </form>
-            <p class="success" id="signup-success" role="status" tabindex="-1" hidden>
-              Thanks! You are signed up for the Starter plan. We will be in touch shortly.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
+					<div class="card" id="signup">
+						<h2>Start your Starter plan</h2>
+						<p class="muted" id="signup-intro">
+							Leave your details and we will get your store ready.
+						</p>
+						<form id="signup-form" novalidate>
+							<div class="field">
+								<label for="name">Name</label>
+								<input
+									id="name"
+									name="name"
+									type="text"
+									autocomplete="name"
+									aria-describedby="name-error"
+									required
+								/>
+								<p class="error" id="name-error" role="alert" hidden></p>
+							</div>
+							<div class="field">
+								<label for="email">Email</label>
+								<input
+									id="email"
+									name="email"
+									type="email"
+									autocomplete="email"
+									inputmode="email"
+									aria-describedby="email-error"
+									required
+								/>
+								<p class="error" id="email-error" role="alert" hidden></p>
+							</div>
+							<button class="btn btn-full" type="submit">
+								Sign up
+							</button>
+						</form>
+						<p class="success" id="signup-success" role="status" tabindex="-1" hidden>
+							Thanks! You are signed up for the Starter plan. We will be in touch
+							shortly.
+						</p>
+					</div>
+				</div>
+			</section>
+		</main>
 
-    <footer class="foot">
-      <div class="wrap">
-        <p>Versalo is a fictional product. This page is a demo and is not affiliated with Shopify.</p>
-      </div>
-    </footer>
+		<footer class="foot">
+			<div class="wrap">
+				<p>
+					Versalo is a fictional product. This page is a demo and is not affiliated with
+					Shopify.
+				</p>
+			</div>
+		</footer>
 
-    <script>
-      import '../scripts/signup.js';
-    </script>
-  </body>
+		<script>
+			import '../scripts/signup.js';
+		</script>
+	</body>
 </html>
