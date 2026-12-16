@@ -820,14 +820,6 @@ h3 {
 	letter-spacing: -0.04em;
 }
 
-.price span {
-	margin-left: 0.2rem;
-	color: var(--muted);
-	font-size: 1rem;
-	font-weight: 500;
-	letter-spacing: 0;
-}
-
 .price-card .ticks {
 	color: var(--muted);
 	font-size: 0.9375rem;
@@ -1008,20 +1000,41 @@ input[aria-invalid='true'] {
 	bottom: 0.75rem;
 	left: 0.75rem;
 	z-index: 20;
-	padding: 1rem 1.1rem;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: 0.9rem;
+	padding: 1.1rem;
 	border: 1px solid var(--line);
-	border-radius: var(--radius);
+	border-radius: 1.25rem;
 	background: #fff;
-	box-shadow: var(--shadow);
+	box-shadow:
+		0 2px 6px rgb(13 27 33 / 0.06),
+		0 24px 48px -16px rgb(13 27 33 / 0.28);
+}
+
+.cookies-icon {
+	padding: 0.6rem;
+	border-radius: 0.9rem;
+	background: var(--brand-soft);
+}
+
+.cookies-title {
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+.cookies-text {
+	margin-top: 0.2rem;
 	font-size: 0.875rem;
 	line-height: 1.45;
+	color: var(--muted);
 }
 
 .cookies-actions {
-	display: flex;
-	justify-content: flex-end;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
 	gap: 0.5rem;
-	margin-top: 0.75rem;
+	margin-top: 0.9rem;
 }
 
 .btn-ghost {

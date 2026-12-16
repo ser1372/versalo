@@ -1,15 +1,27 @@
-<div class="cookies" id="cookies" role="region" aria-label="Cookies" hidden>
-	<p>
-		<strong>Cookies.</strong> With your OK we would use analytics cookies to count visits. This
-		demo loads no analytics and only remembers your answer.
-	</p>
-	<div class="cookies-actions">
-		<button class="btn btn-small btn-ghost" type="button" data-consent="declined">
-			Decline
-		</button>
-		<button class="btn btn-small" type="button" data-consent="accepted">
-			Accept
-		</button>
+<div class="cookies" id="cookies" role="region" aria-labelledby="cookies-title" hidden>
+	<img
+		class="cookies-icon"
+		src={`${import.meta.env.BASE_URL}images/cookie.svg`}
+		width="44"
+		height="44"
+		alt=""
+	/>
+	<div>
+		<p class="cookies-title" id="cookies-title">
+			Cookies, only if you say so
+		</p>
+		<p class="cookies-text">
+			We would use analytics cookies to see which pages bring signups. This demo loads none
+			and only remembers your answer.
+		</p>
+		<div class="cookies-actions">
+			<button class="btn btn-small" type="button" data-consent="accepted">
+				Accept
+			</button>
+			<button class="btn btn-small btn-ghost" type="button" data-consent="declined">
+				No, thanks
+			</button>
+		</div>
 	</div>
 </div>
 
