@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { extname, join, normalize, sep } from 'node:path';
+import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const BASE = '/versalo/';
@@ -16,20 +16,22 @@ const types = {
 	'.txt': 'text/plain; charset=utf-8',
 };
 
-createServer(async (req, res) => {
-	const { pathname } = new URL(req.url, 'http://localhost');
-	if (!pathname.startsWith(BASE)) {
-		res.writeHead(404).end('Not found');
-		return;
-	}
+function resolve(url) {
+	const { pathname } = new URL(url, 'http://localhost');
+	if (!pathname.startsWith(BASE)) return null;
 	let rel = decodeURIComponent(pathname.slice(BASE.length));
 	if (rel === '' || rel.endsWith('/')) rel += 'index.html';
 	const file = normalize(join(root, rel));
-	if (!file.startsWith(root) || file.includes(`${sep}..${sep}`)) {
-		res.writeHead(403).end('Forbidden');
-		return;
-	}
+	return file.startsWith(root) ? file : null;
+}
+
+createServer(async (req, res) => {
 	try {
+		const file = resolve(req.url);
+		if (!file) {
+			res.writeHead(404).end('Not found');
+			return;
+		}
 		const body = await readFile(file);
 		res.writeHead(200, { 'Content-Type': types[extname(file)] ?? 'application/octet-stream' });
 		res.end(body);

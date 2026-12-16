@@ -1,3 +1,5 @@
+window.dataLayer = window.dataLayer || [];
+
 const form = document.getElementById('signup-form');
 const success = document.getElementById('signup-success');
 const button = form.querySelector('button[type="submit"]');
@@ -30,6 +32,8 @@ function validate(f) {
 	return !message;
 }
 
+form.hidden = false;
+
 fields.forEach(function (f) {
 	f.input.addEventListener('input', function () {
 		if (f.input.hasAttribute('aria-invalid')) validate(f);
@@ -50,7 +54,6 @@ form.addEventListener('submit', function (e) {
 	form.reset();
 	success.hidden = false;
 	success.focus();
-	window.dataLayer = window.dataLayer || [];
 	window.dataLayer.push({ event: 'generate_lead', plan: 'starter' });
 
 	button.disabled = true;

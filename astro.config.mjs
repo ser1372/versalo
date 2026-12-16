@@ -5,4 +5,15 @@ export default defineConfig({
 	base: '/versalo/',
 	trailingSlash: 'always',
 	build: { inlineStylesheets: 'always' },
+	markdown: { syntaxHighlight: false },
+	security: {
+		csp: {
+			directives: [
+				"default-src 'self'",
+				"object-src 'none'",
+				"base-uri 'self'",
+				"form-action 'self'",
+			],
+		},
+	},
 });
