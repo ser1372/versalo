@@ -560,7 +560,7 @@ h1 {
 
 /* Sections */
 .section {
-	padding: 3.5rem 0;
+	padding: 2rem 0;
 }
 
 h2 {
@@ -1113,7 +1113,7 @@ input[aria-invalid='true'] {
 	}
 
 	.section {
-		padding: 5.5rem 0;
+		padding: 2.5rem 0;
 	}
 
 	.head {
